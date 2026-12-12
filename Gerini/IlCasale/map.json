@@ -499,7 +499,14 @@
       "thumb": "img/thumbs/17_p1-soggiorno-2.jpg",
       "startLon": null,
       "startLat": null,
-      "hotspots": []
+      "hotspots": [
+        {
+          "lon": 11.845815729328843,
+          "lat": 0.7673595911631708,
+          "targetId": "p15",
+          "label": ""
+        }
+      ]
     },
     {
       "id": "p18",
