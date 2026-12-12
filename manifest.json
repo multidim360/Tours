@@ -1,10 +1,23 @@
 {
   "$schema": "apphub-manifest/1",
   "title": "Launcher",
-  "version": 8,
-  "updatedAt": "2026-12-12T14:19:16.292Z",
+  "subtitle": "Indice applicazioni",
+  "version": 9,
+  "updatedAt": "2026-12-12T14:32:30.366Z",
   "footer": false,
   "groups": [
+    {
+      "id": "g-4vbup3",
+      "name": "Apps",
+      "apps": [
+        {
+          "id": "a-8c31rk",
+          "title": "Tour Generator",
+          "url": "ToursGenerator/index.html",
+          "target": "_self"
+        }
+      ]
+    },
     {
       "id": "g-4u61mu",
       "name": "Tours",
