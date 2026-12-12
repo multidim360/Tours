@@ -717,15 +717,36 @@ function selectPano(index, cb){
     if (cb) cb(true);
   });
 }
+/* posizione di navigazione salvata in localStorage, per ripartire da lì dopo un refresh */
+var POS_KEY="tour360:pos:"+location.pathname;
+function loadPos(){
+  try { return JSON.parse(localStorage.getItem(POS_KEY)); } catch(e){ return null; }
+}
+function savePos(){
+  if (currentIndex<0) return;
+  try { localStorage.setItem(POS_KEY, JSON.stringify({id:panos[currentIndex].id, lon:lon, lat:lat, zoom:zoomTarget})); } catch(e){}
+}
 function startViewer(){
-  var si=indexById(DATA.startId); if (si<0) si=0;
+  var saved=loadPos();
+  var si=saved?indexById(saved.id):-1;
+  if (si<0){ saved=null; si=indexById(DATA.startId); }
+  if (si<0) si=0;
   panos.forEach(function(pp,ii){ addThumbnail(ii); });
   function tryStart(k){
     if (k>=panos.length){
       fatal("Nessuna immagine caricata", "Le immagini del tour non si sono caricate su questo dispositivo.", "Esporta di nuovo il tour a risoluzione ridotta (consigliata per i telefoni).");
       return;
     }
-    selectPano((si+k)%panos.length, function(ok){ if (!ok) tryStart(k+1); });
+    selectPano((si+k)%panos.length, function(ok){
+      if (!ok){ tryStart(k+1); return; }
+      if (saved && k===0){
+        if (isFinite(saved.lon) && isFinite(saved.lat)){ lon=saved.lon; lat=saved.lat; }
+        if (saved.zoom>0){ setZoomTarget(saved.zoom); userZoom=zoomTarget; }
+      }
+      /* si salva solo dopo il primo caricamento, per non sovrascrivere la posizione salvata */
+      setInterval(savePos, 500);
+      window.addEventListener("pagehide", savePos);
+    });
   }
   tryStart(0);
 }
