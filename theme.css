@@ -1,0 +1,79 @@
+/* =========================================================
+   Tema ENTERPRISE — portale aziendale: sobrio, compatto, leggibile
+   Uso: copia questo file nella root e rinominalo theme.css
+   ========================================================= */
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&display=swap');
+
+/* ---------- Variabili ---------- */
+:root{
+  --paper:#f4f6f9; --paper-2:#e9edf3; --card:#ffffff;
+  --ink:#172033; --ink-2:#4a5568; --ink-3:#718096;
+  --line:#dde3ec; --line-2:#c3ccda;
+  --accent:#1459c7; --accent-soft:rgba(20,89,199,.09);
+  --grid:transparent; --grid-strong:transparent;
+  --sans:"Source Sans 3",ui-sans-serif,system-ui,"Segoe UI",sans-serif;
+  --mono:"Source Sans 3",ui-sans-serif,system-ui,"Segoe UI",sans-serif;
+  --radius:4px;
+  --barra:#10294d;
+}
+[data-theme="dark"]{
+  --paper:#0f141c; --paper-2:#1b2330; --card:#151c27;
+  --ink:#e8edf5; --ink-2:#a9b4c6; --ink-3:#77839a;
+  --line:#26303f; --line-2:#364356;
+  --accent:#5b9bff; --accent-soft:rgba(91,155,255,.13);
+  --barra:#0b1a33;
+}
+
+body{background-image:none}
+
+/* ---------- Barra applicativa blu ---------- */
+.top{border:0;border-radius:var(--radius) var(--radius) 0 0;background:var(--barra);color:#fff;overflow:hidden}
+.brand,.tools,.tool,.counter{border-color:rgba(255,255,255,.14)}
+.brand h1{font-size:20px;font-weight:700}
+.brand p{color:#b7c6e0;text-transform:none;letter-spacing:0;font-size:13px;margin-top:2px}
+.mark{border:0;width:34px;height:34px;border-radius:var(--radius);background:#fff}
+.mark::before,.mark::after{display:none}
+.mark i{inset:8px;background:linear-gradient(90deg,#1459c7 0 45%,transparent 45% 55%,#1459c7 55%) top/100% 45% no-repeat,
+  linear-gradient(90deg,#1459c7 0 45%,transparent 45% 55%,#1459c7 55%) bottom/100% 45% no-repeat}
+.search input{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:var(--radius);color:#fff;padding:8px 46px 8px 36px}
+.search input:focus{border-color:#fff;background:rgba(255,255,255,.16)}
+.search input::placeholder,.search svg{color:#b7c6e0}
+.search svg{left:12px}
+.search kbd{right:10px;color:#b7c6e0;border-color:rgba(255,255,255,.25)}
+.tool,.counter span{color:#b7c6e0}
+.tool:hover,.tool[aria-pressed="true"]{background:rgba(255,255,255,.12);color:#fff}
+.tool[aria-pressed="true"]{box-shadow:inset 0 -3px 0 #5b9bff}
+
+/* ---------- Schede ---------- */
+.groups{border:1px solid var(--line);border-top:0;border-radius:0 0 var(--radius) var(--radius);background:var(--card)}
+.gtab{border-right:0;font-size:14.5px;font-weight:600}
+.gtab[aria-selected="true"]{color:var(--accent)}
+.gtab[aria-selected="true"]::after{height:3px;bottom:0}
+
+/* ---------- Gruppi ---------- */
+main{padding-top:28px}
+.section{margin-bottom:36px}
+.sec-head{border-bottom:1px solid var(--line-2);padding-bottom:10px;margin-bottom:16px}
+.sec-head h2{font-size:19px;font-weight:700;letter-spacing:0;padding-left:0}
+.sec-head h2::before{display:none}
+.sec-head p{padding-left:0}
+
+/* ---------- Card ---------- */
+.grid{gap:16px}
+.card{border-radius:var(--radius);box-shadow:0 1px 2px rgba(16,41,77,.08)}
+.card:hover,.card:focus-visible{border-color:var(--accent);transform:none;box-shadow:0 6px 18px -8px rgba(16,41,77,.35)}
+.card::before,.card::after{display:none}
+.body h3{font-size:16.5px;font-weight:700}
+.body p{font-size:14px}
+.host{font-size:12.5px}
+.foot{border-top-style:solid}
+.go{border-radius:var(--radius)}
+.card:hover .go{background:var(--accent);border-color:var(--accent);color:#fff}
+.fallback{background:linear-gradient(135deg,var(--accent-soft),var(--paper-2))}
+.fallback span{border:0;border-radius:var(--radius);background:var(--card);color:var(--accent);font-size:28px}
+
+/* ---------- Cartiglio come piè di pagina ---------- */
+.titleblock{border:1px solid var(--line);border-radius:var(--radius);background:var(--card)}
+.btn{border-radius:var(--radius);background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.ghost{background:transparent;color:var(--accent)}
+[data-theme="dark"] .btn:not(.ghost){color:#0b1a33}
