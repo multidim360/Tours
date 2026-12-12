@@ -1,0 +1,90 @@
+/* =========================================================
+   Tema IMMOBILIARE — agenzia: avorio, blu notte e oro, card come annunci
+   Uso: copia questo file nella root e rinominalo theme.css
+   ========================================================= */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Lato:wght@400;700&display=swap');
+
+/* ---------- Variabili ---------- */
+:root{
+  --paper:#f8f5ee; --paper-2:#efe9dc; --card:#ffffff;
+  --ink:#14263d; --ink-2:#4b5a6e; --ink-3:#8b94a2;
+  --line:#e6ded0; --line-2:#cfc3ac;
+  --accent:#a9812f; --accent-soft:rgba(169,129,47,.13);
+  --grid:transparent; --grid-strong:transparent;
+  --sans:"Lato",ui-sans-serif,system-ui,"Segoe UI",sans-serif;
+  --mono:"Lato",ui-sans-serif,system-ui,"Segoe UI",sans-serif;
+  --radius:10px;
+}
+[data-theme="dark"]{
+  --paper:#0d1724; --paper-2:#162334; --card:#132033;
+  --ink:#f3eee2; --ink-2:#b4bdcb; --ink-3:#7d899b;
+  --line:#233247; --line-2:#35475f;
+  --accent:#d4ab55; --accent-soft:rgba(212,171,85,.15);
+}
+
+/* ---------- Sfondo: profilo di case in basso ---------- */
+body{
+  background-image:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='480' height='140' fill='%23a9812f' fill-opacity='.13'><path d='M0 140V90L35 62l35 28V72h14v30l1 1V140zM95 140V48h46v92zM150 140V84l45-36 45 36v56zM252 140V30h34v110zM296 140V76h50v64zM356 140V92l30-24 30 24V56h16v49l8 7v28zM445 140V66h35v74z'/></svg>");
+  background-repeat:repeat-x; background-position:left bottom; background-size:auto;
+}
+
+/* ---------- Titoli con grazie ---------- */
+.brand h1,.sec-head h2,.body h3,.state h3,.fallback span{font-family:"Playfair Display",Georgia,serif;letter-spacing:0}
+.brand h1{font-size:25px;font-weight:700}
+.brand p{color:var(--accent);font-weight:700;letter-spacing:.16em}
+
+/* ---------- Intestazione ---------- */
+.top{border:0;border-radius:var(--radius) var(--radius) 0 0;background:var(--card);box-shadow:0 10px 30px -18px rgba(20,38,61,.45);border-top:4px solid var(--accent)}
+.brand,.tools,.tool,.counter{border-color:var(--line)}
+.mark{border:0;width:42px;height:42px;background:#14263d;border-radius:50%}
+.mark::before,.mark::after{display:none}
+.mark i{inset:9px;background:#d4ab55;clip-path:polygon(50% 0,100% 45%,86% 45%,86% 100%,60% 100%,60% 66%,40% 66%,40% 100%,14% 100%,14% 45%,0 45%)}
+.search input{border:1px solid var(--line-2);border-radius:30px;padding:10px 50px 10px 42px}
+.search input:focus{border-color:var(--accent)}
+.search svg{left:16px;color:var(--accent)}
+.search kbd{right:14px;border-radius:6px}
+
+/* ---------- Schede ---------- */
+.groups{border:0;border-top:1px solid var(--line);border-radius:0 0 var(--radius) var(--radius);background:var(--card);justify-content:center}
+.gtab{border-right:0;text-transform:uppercase;letter-spacing:.1em;font-size:12px;font-weight:700;padding:14px 22px}
+.gtab[aria-selected="true"]{color:var(--accent);background:transparent}
+.gtab[aria-selected="true"]::after{left:22px;right:22px;bottom:0;height:3px}
+
+/* ---------- Gruppi: titolo centrato con filetto oro ---------- */
+.sec-head{grid-template-columns:1fr;justify-items:center;text-align:center;border-bottom:0;margin-bottom:28px;position:relative;padding-bottom:18px}
+.sec-head::after{content:"";position:absolute;bottom:0;left:50%;width:64px;height:2px;margin-left:-32px;background:var(--accent)}
+.sec-head h2{padding-left:0;font-size:32px;font-weight:600}
+.sec-head h2::before{display:none}
+.sec-head p{padding-left:0;margin-left:auto;margin-right:auto;font-size:15px}
+.sec-meta{display:none}
+
+/* ---------- Card: annuncio immobiliare ---------- */
+.grid{gap:26px}
+.card{border-radius:var(--radius);box-shadow:0 6px 20px -14px rgba(20,38,61,.45)}
+.card:hover,.card:focus-visible{border-color:var(--accent);transform:translateY(-6px);box-shadow:0 22px 40px -22px rgba(20,38,61,.55)}
+.card::before,.card::after{display:none}
+.thumb{border-radius:9px 9px 0 0;border-bottom:3px solid var(--accent)}
+.thumb::after{content:"Visita →";position:absolute;right:10px;bottom:10px;background:#14263d;color:#fff;font-size:12px;font-weight:700;
+  letter-spacing:.06em;padding:6px 14px;border-radius:30px;opacity:0;transform:translateY(8px);transition:opacity .2s,transform .2s}
+.card:hover .thumb::after,.card:focus-visible .thumb::after{opacity:1;transform:translateY(0)}
+.body h3{font-size:19px;font-weight:600}
+.foot{border-top:1px solid var(--line)}
+.go{border-radius:50%;border-color:var(--accent);color:var(--accent)}
+.card:hover .go{background:var(--accent);border-color:var(--accent);color:#fff}
+.fallback{background:linear-gradient(160deg,var(--paper-2),var(--accent-soft))}
+.fallback span{border:0;border-radius:50%;background:var(--card);color:var(--accent);width:78px;height:78px;padding:0;display:flex;align-items:center;justify-content:center;font-size:28px}
+
+/* ---------- Vista elenco ---------- */
+.list .grid{background:var(--card);border-radius:var(--radius)}
+.list .card{border-radius:0}
+.list .thumb{border-radius:8px;border:1px solid var(--line)}
+.list .thumb::after{display:none}
+.list .fallback span{width:38px;height:38px;font-size:14px}
+
+/* ---------- Cartiglio e messaggi ---------- */
+.titleblock{border:0;border-radius:var(--radius);background:#14263d;color:#fff}
+.titleblock div{border-color:rgba(255,255,255,.14)}
+.titleblock small{color:#d4ab55}
+.state{border-radius:var(--radius)}
+.btn{border-radius:30px;background:#14263d;border-color:#14263d;color:#fff}
+.btn.ghost{background:transparent;border-color:var(--accent);color:var(--accent)}
