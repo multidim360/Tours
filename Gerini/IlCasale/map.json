@@ -1,0 +1,792 @@
+{
+  "version": 1,
+  "title": "IlCasale",
+  "panos": [
+    {
+      "id": "p1",
+      "name": "EXT Frontale",
+      "image": "img/01_ext-frontale.jpg",
+      "thumb": "img/thumbs/01_ext-frontale.jpg",
+      "startLon": 182.4,
+      "startLat": -11.700000000000001,
+      "hotspots": [
+        {
+          "lon": -130.58977370388507,
+          "lat": 9.692405579713409,
+          "targetId": "p4",
+          "label": ""
+        },
+        {
+          "lon": 133.96428629235683,
+          "lat": 12.515829967417957,
+          "targetId": "p5",
+          "label": ""
+        },
+        {
+          "lon": -142.11573753340693,
+          "lat": -17.574080259341727,
+          "targetId": "p2",
+          "label": ""
+        },
+        {
+          "lon": 152.6698722374036,
+          "lat": -15.102391031212036,
+          "targetId": "p3",
+          "label": ""
+        },
+        {
+          "lon": 179.60022032694164,
+          "lat": 14.575237583783874,
+          "targetId": "p7",
+          "label": ""
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "name": "EXT Lato Destro",
+      "image": "img/02_ext-lato-destro.jpg",
+      "thumb": "img/thumbs/02_ext-lato-destro.jpg",
+      "startLon": null,
+      "startLat": null,
+      "hotspots": [
+        {
+          "lon": -70.04567348441307,
+          "lat": 46.19571193181385,
+          "targetId": "p4",
+          "label": ""
+        },
+        {
+          "lon": 96.35823116610753,
+          "lat": 5.630811905570852,
+          "targetId": "p1",
+          "label": ""
+        },
+        {
+          "lon": 165.96253225887156,
+          "lat": 43.20797844251964,
+          "targetId": "p7",
+          "label": ""
+        },
+        {
+          "lon": -144.66176880934498,
+          "lat": 5.705138499082892,
+          "targetId": "p6",
+          "label": ""
+        },
+        {
+          "lon": 142.79799334120074,
+          "lat": -30.781397749385775,
+          "targetId": "p12",
+          "label": ""
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "name": "EXT Lato Sinistro",
+      "image": "img/03_ext-lato-sinistro.jpg",
+      "thumb": "img/thumbs/03_ext-lato-sinistro.jpg",
+      "startLon": null,
+      "startLat": null,
+      "hotspots": [
+        {
+          "lon": -177.65427652574988,
+          "lat": 29.939678841532306,
+          "targetId": "p5",
+          "label": ""
+        },
+        {
+          "lon": -150.2472813833789,
+          "lat": 8.982133412781948,
+          "targetId": "p6",
+          "label": ""
+        },
+        {
+          "lon": -127.74137567483642,
+          "lat": 40.60573369201707,
+          "targetId": "p7",
+          "label": ""
+        },
+        {
+          "lon": -60.84748327769314,
+          "lat": -1.1315414210123578,
+          "targetId": "p1",
+          "label": ""
+        },
+        {
+          "lon": -95.88973071420209,
+          "lat": 23.080916473358073,
+          "targetId": "p4",
+          "label": ""
+        },
+        {
+          "lon": -90.50237396254279,
+          "lat": 1.0077065515376518,
+          "targetId": "p2",
+          "label": ""
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "name": "EXT Panoramica Destra",
+      "image": "img/04_ext-panoramica-destra.jpg",
+      "thumb": "img/thumbs/04_ext-panoramica-destra.jpg",
+      "startLon": null,
+      "startLat": null,
+      "hotspots": [
+        {
+          "lon": 124.21542707016893,
+          "lat": 7.575838873867767,
+          "targetId": "p7",
+          "label": ""
+        },
+        {
+          "lon": 72.93982116959963,
+          "lat": -22.083565837641828,
+          "targetId": "p1",
+          "label": ""
+        },
+        {
+          "lon": 165.9202013741145,
+          "lat": -11.703604539485141,
+          "targetId": "p6",
+          "label": ""
+        },
+        {
+          "lon": 142.17600045318926,
+          "lat": -47.356185560627324,
+          "targetId": "p2",
+          "label": ""
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "name": "EXT Panoramica Sinistra",
+      "image": "img/05_ext-panoramica-sinistra.jpg",
+      "thumb": "img/thumbs/05_ext-panoramica-sinistra.jpg",
+      "startLon": null,
+      "startLat": null,
+      "hotspots": [
+        {
+          "lon": -36.45506598666596,
+          "lat": -27.025848063988533,
+          "targetId": "p3",
+          "label": ""
+        },
+        {
+          "lon": -103.83451976476285,
+          "lat": -14.311303639406418,
+          "targetId": "p6",
+          "label": ""
+        },
+        {
+          "lon": -66.01841695024007,
+          "lat": 6.7289007973138695,
+          "targetId": "p7",
+          "label": ""
+        }
+      ]
+    },
+    {
+      "id": "p6",
+      "name": "EXT Retro",
+      "image": "img/06_ext-retro.jpg",
+      "thumb": "img/thumbs/06_ext-retro.jpg",
+      "startLon": null,
+      "startLat": null,
+      "hotspots": [
+        {
+          "lon": -40.10272207181257,
+          "lat": -6.918529425794759,
+          "targetId": "p2",
+          "label": ""
+        },
+        {
+          "lon": -47.3451844285991,
+          "lat": 11.394346015483023,
+          "targetId": "p4",
+          "label": ""
+        },
+        {
+          "lon": 9.935282152100049,
+          "lat": -7.8147309869556665,
+          "targetId": "p3",
+          "label": ""
+        },
+        {
+          "lon": 37.563786596612445,
+          "lat": 4.614436912991366,
+          "targetId": "p5",
+          "label": ""
+        },
+        {
+          "lon": -10.865698410783308,
+          "lat": 20.212715684674805,
+          "targetId": "p7",
+          "label": ""
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "name": "EXT Tetto",
+      "image": "img/07_ext-tetto.jpg",
+      "thumb": "img/thumbs/07_ext-tetto.jpg",
+      "startLon": 279.2999999999998,
+      "startLat": -85,
+      "hotspots": [
+        {
+          "lon": -161.01511259442242,
+          "lat": -52.60854929265972,
+          "targetId": "p6",
+          "label": ""
+        },
+        {
+          "lon": 10.716844776631506,
+          "lat": -55.760404484126894,
+          "targetId": "p1",
+          "label": ""
+        },
+        {
+          "lon": -36.53201975397298,
+          "lat": -67.69349280848584,
+          "targetId": "p2",
+          "label": ""
+        },
+        {
+          "lon": -75.30115257639753,
+          "lat": -52.480065127733354,
+          "targetId": "p4",
+          "label": ""
+        },
+        {
+          "lon": 62.820831592961305,
+          "lat": -66.48989281088018,
+          "targetId": "p3",
+          "label": ""
+        },
+        {
+          "lon": 109.43392645065545,
+          "lat": -59.57089282153905,
+          "targetId": "p5",
+          "label": ""
+        }
+      ]
+    },
+    {
+      "id": "p8",
+      "name": "P0_Bagno_1",
+      "image": "img/08_p0-bagno-1.jpg",
+      "thumb": "img/thumbs/08_p0-bagno-1.jpg",
+      "startLon": null,
+      "startLat": null,
+      "hotspots": [
+        {
+          "lon": -169.9964178715111,
+          "lat": 2.5812219887416603,
+          "targetId": "p9",
+          "label": ""
+        }
+      ]
+    },
+    {
+      "id": "p9",
+      "name": "P0_Corridoio",
+      "image": "img/09_p0-corridoio.jpg",
+      "thumb": "img/thumbs/09_p0-corridoio.jpg",
+      "startLon": -349.8000000000002,
+      "startLat": -7.599999999999992,
+      "hotspots": [
+        {
+          "lon": 87.7117523371918,
+          "lat": -2.691761981501699,
+          "targetId": "p13",
+          "label": ""
+        },
+        {
+          "lon": -168.46492795898567,
+          "lat": 1.0273517321003425,
+          "targetId": "p8",
+          "label": ""
+        },
+        {
+          "lon": -8.062539401575739,
+          "lat": 7.5824282862009795,
+          "targetId": "p20",
+          "label": ""
+        },
+        {
+          "lon": -19.288190344832827,
+          "lat": -1.7248847034643688,
+          "targetId": "p12",
+          "label": ""
+        },
+        {
+          "lon": -0.8768596402740013,
+          "lat": -1.0256304861016332,
+          "targetId": "p10",
+          "label": ""
+        }
+      ]
+    },
+    {
+      "id": "p10",
+      "name": "P0_Cucina_1",
+      "image": "img/10_p0-cucina-1.jpg",
+      "thumb": "img/thumbs/10_p0-cucina-1.jpg",
+      "startLon": null,
+      "startLat": null,
+      "hotspots": [
+        {
+          "lon": 9.18097913308192,
+          "lat": -3.063240105619954,
+          "targetId": "p2",
+          "label": ""
+        },
+        {
+          "lon": -8.713047505576508,
+          "lat": -15.468497154310214,
+          "targetId": "p12",
+          "label": ""
+        },
+        {
+          "lon": 29.7458215045336,
+          "lat": 5.028705538800381,
+          "targetId": "p20",
+          "label": ""
+        }
+      ]
+    },
+    {
+      "id": "p11",
+      "name": "P0_Ripostiglio",
+      "image": "img/11_p0-ripostiglio.jpg",
+      "thumb": "img/thumbs/11_p0-ripostiglio.jpg",
+      "startLon": null,
+      "startLat": null,
+      "hotspots": [
+        {
+          "lon": -37.93300323178297,
+          "lat": -4.84409476767874,
+          "targetId": "p12",
+          "label": ""
+        }
+      ]
+    },
+    {
+      "id": "p12",
+      "name": "P0_Soggiorno_1",
+      "image": "img/12_p0-soggiorno-1.jpg",
+      "thumb": "img/thumbs/12_p0-soggiorno-1.jpg",
+      "startLon": null,
+      "startLat": null,
+      "hotspots": [
+        {
+          "lon": 160.38945753400338,
+          "lat": 5.7871339300195785,
+          "targetId": "p2",
+          "label": ""
+        },
+        {
+          "lon": -56.50923113642512,
+          "lat": 4.048435578411855,
+          "targetId": "p10",
+          "label": ""
+        },
+        {
+          "lon": 55.79802543373868,
+          "lat": -3.6229647958223126,
+          "targetId": "p11",
+          "label": ""
+        },
+        {
+          "lon": 1.9213414182782669,
+          "lat": -1.6692650191773026,
+          "targetId": "p9",
+          "label": ""
+        },
+        {
+          "lon": -102.21473216665854,
+          "lat": 16.82559365344227,
+          "targetId": "p20",
+          "label": ""
+        }
+      ]
+    },
+    {
+      "id": "p13",
+      "name": "P0_Stanza_1",
+      "image": "img/13_p0-stanza-1.jpg",
+      "thumb": "img/thumbs/13_p0-stanza-1.jpg",
+      "startLon": null,
+      "startLat": null,
+      "hotspots": [
+        {
+          "lon": -97.75644611233257,
+          "lat": -14.573855143400408,
+          "targetId": "p15",
+          "label": ""
+        }
+      ]
+    },
+    {
+      "id": "p14",
+      "name": "P1_Bagno_2",
+      "image": "img/14_p1-bagno-2.jpg",
+      "thumb": "img/thumbs/14_p1-bagno-2.jpg",
+      "startLon": null,
+      "startLat": null,
+      "hotspots": [
+        {
+          "lon": 176.0162124265695,
+          "lat": 4.782302410430987,
+          "targetId": "p15",
+          "label": ""
+        }
+      ]
+    },
+    {
+      "id": "p15",
+      "name": "P1_Corridoio",
+      "image": "img/15_p1-corridoio.jpg",
+      "thumb": "img/thumbs/15_p1-corridoio.jpg",
+      "startLon": null,
+      "startLat": null,
+      "hotspots": [
+        {
+          "lon": -11.028897282451315,
+          "lat": 0.25194412731337934,
+          "targetId": "p14",
+          "label": ""
+        },
+        {
+          "lon": 17.057064891457753,
+          "lat": 1.9182002537453542,
+          "targetId": "p17",
+          "label": ""
+        },
+        {
+          "lon": -23.788267118763557,
+          "lat": 2.8684884486891065,
+          "targetId": "p19",
+          "label": ""
+        }
+      ]
+    },
+    {
+      "id": "p16",
+      "name": "P1_Cucina_2",
+      "image": "img/16_p1-cucina-2.jpg",
+      "thumb": "img/thumbs/16_p1-cucina-2.jpg",
+      "startLon": null,
+      "startLat": null,
+      "hotspots": [
+        {
+          "lon": 61.24276622810286,
+          "lat": 2.0172770915486637,
+          "targetId": "p15",
+          "label": ""
+        }
+      ]
+    },
+    {
+      "id": "p17",
+      "name": "P1_Soggiorno_2",
+      "image": "img/17_p1-soggiorno-2.jpg",
+      "thumb": "img/thumbs/17_p1-soggiorno-2.jpg",
+      "startLon": null,
+      "startLat": null,
+      "hotspots": []
+    },
+    {
+      "id": "p18",
+      "name": "P1_Stanza_2",
+      "image": "img/18_p1-stanza-2.jpg",
+      "thumb": "img/thumbs/18_p1-stanza-2.jpg",
+      "startLon": null,
+      "startLat": null,
+      "hotspots": [
+        {
+          "lon": -58.170993679462065,
+          "lat": -0.14429162522991135,
+          "targetId": "p15",
+          "label": ""
+        }
+      ]
+    },
+    {
+      "id": "p19",
+      "name": "P1_Stanza_3",
+      "image": "img/19_p1-stanza-3.jpg",
+      "thumb": "img/thumbs/19_p1-stanza-3.jpg",
+      "startLon": null,
+      "startLat": null,
+      "hotspots": [
+        {
+          "lon": -1.6927747237686088,
+          "lat": 0.17327457437527016,
+          "targetId": "p15",
+          "label": ""
+        }
+      ]
+    },
+    {
+      "id": "p20",
+      "name": "Scale",
+      "image": "img/20_scale.jpg",
+      "thumb": "img/thumbs/20_scale.jpg",
+      "startLon": null,
+      "startLat": null,
+      "hotspots": [
+        {
+          "lon": 51.235467984567684,
+          "lat": -23.859094619026052,
+          "targetId": "p9",
+          "label": ""
+        },
+        {
+          "lon": 80.51896018017464,
+          "lat": -18.4982234198131,
+          "targetId": "p11",
+          "label": ""
+        },
+        {
+          "lon": 120.96486572447475,
+          "lat": -30.700651881311856,
+          "targetId": "p12",
+          "label": ""
+        },
+        {
+          "lon": 144.3091503334548,
+          "lat": -12.524484146896611,
+          "targetId": "p2",
+          "label": ""
+        },
+        {
+          "lon": 50.0460070304203,
+          "lat": 14.89009431212142,
+          "targetId": "p15",
+          "label": ""
+        },
+        {
+          "lon": 38.82227443125006,
+          "lat": 20.85635242741401,
+          "targetId": "p16",
+          "label": ""
+        },
+        {
+          "lon": 77.92528403119955,
+          "lat": 20.58384521501995,
+          "targetId": "p18",
+          "label": ""
+        },
+        {
+          "lon": -4.827775045295984,
+          "lat": -28.853459686463466,
+          "targetId": "p10",
+          "label": ""
+        }
+      ]
+    }
+  ],
+  "startId": "p1",
+  "autoRotateSpeed": 0.04,
+  "autoRotateDir": 1,
+  "autopilot": null,
+  "video": {
+    "steps": [
+      {
+        "pano": "p1",
+        "on": true,
+        "dur": 10,
+        "mov": "cw",
+        "spd": 0,
+        "lon": 182.4,
+        "lat": -11.700000000000001
+      },
+      {
+        "pano": "p2",
+        "on": true,
+        "dur": 10,
+        "mov": "cw",
+        "spd": 0,
+        "lon": 0,
+        "lat": 0
+      },
+      {
+        "pano": "p3",
+        "on": true,
+        "dur": 10,
+        "mov": "cw",
+        "spd": 0,
+        "lon": 0,
+        "lat": 0
+      },
+      {
+        "pano": "p4",
+        "on": true,
+        "dur": 10,
+        "mov": "cw",
+        "spd": 0,
+        "lon": 0,
+        "lat": 0
+      },
+      {
+        "pano": "p5",
+        "on": true,
+        "dur": 10,
+        "mov": "cw",
+        "spd": 0,
+        "lon": 0,
+        "lat": 0
+      },
+      {
+        "pano": "p6",
+        "on": true,
+        "dur": 10,
+        "mov": "cw",
+        "spd": 0,
+        "lon": 0,
+        "lat": 0
+      },
+      {
+        "pano": "p7",
+        "on": true,
+        "dur": 10,
+        "mov": "cw",
+        "spd": 0,
+        "lon": 279.2999999999998,
+        "lat": -85
+      },
+      {
+        "pano": "p8",
+        "on": true,
+        "dur": 10,
+        "mov": "cw",
+        "spd": 0,
+        "lon": 0,
+        "lat": 0
+      },
+      {
+        "pano": "p9",
+        "on": true,
+        "dur": 10,
+        "mov": "cw",
+        "spd": 0,
+        "lon": -349.8000000000002,
+        "lat": -7.599999999999992
+      },
+      {
+        "pano": "p10",
+        "on": true,
+        "dur": 10,
+        "mov": "cw",
+        "spd": 0,
+        "lon": 0,
+        "lat": 0
+      },
+      {
+        "pano": "p11",
+        "on": true,
+        "dur": 10,
+        "mov": "cw",
+        "spd": 0,
+        "lon": 0,
+        "lat": 0
+      },
+      {
+        "pano": "p12",
+        "on": true,
+        "dur": 10,
+        "mov": "cw",
+        "spd": 0,
+        "lon": 0,
+        "lat": 0
+      },
+      {
+        "pano": "p13",
+        "on": true,
+        "dur": 10,
+        "mov": "cw",
+        "spd": 0,
+        "lon": 0,
+        "lat": 0
+      },
+      {
+        "pano": "p14",
+        "on": true,
+        "dur": 10,
+        "mov": "cw",
+        "spd": 0,
+        "lon": 0,
+        "lat": 0
+      },
+      {
+        "pano": "p15",
+        "on": true,
+        "dur": 10,
+        "mov": "cw",
+        "spd": 0,
+        "lon": 0,
+        "lat": 0
+      },
+      {
+        "pano": "p16",
+        "on": true,
+        "dur": 10,
+        "mov": "cw",
+        "spd": 0,
+        "lon": 0,
+        "lat": 0
+      },
+      {
+        "pano": "p17",
+        "on": true,
+        "dur": 10,
+        "mov": "cw",
+        "spd": 0,
+        "lon": 0,
+        "lat": 0
+      },
+      {
+        "pano": "p18",
+        "on": true,
+        "dur": 10,
+        "mov": "cw",
+        "spd": 0,
+        "lon": 0,
+        "lat": 0
+      },
+      {
+        "pano": "p19",
+        "on": true,
+        "dur": 10,
+        "mov": "cw",
+        "spd": 0,
+        "lon": 0,
+        "lat": 0
+      },
+      {
+        "pano": "p20",
+        "on": true,
+        "dur": 10,
+        "mov": "cw",
+        "spd": 0,
+        "lon": 0,
+        "lat": 0
+      }
+    ],
+    "dur": 10,
+    "mov": "cw",
+    "sweep": 120,
+    "speed": 0,
+    "fmt": "mp4",
+    "trType": "dissolve",
+    "trDur": 1.5,
+    "res": "1920x1080"
+  },
+  "allowDownload": false
+}
